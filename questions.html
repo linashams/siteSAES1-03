@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>SAES103</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body>
+
+                    <!--  ----------------------Navbar--------------- -->
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #87123B;">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+            <img src="assets/img/logo_universite.png" alt="logo univ" width="155" height="60">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href="presentation.html">Présentation</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="questions.html">Théorie</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="machine-virtuelle.html">Machine virtuelle</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="serveur_web.html">Serveur Web</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="frise_chrono.html">Frise chronologique</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+                    <!--  ----------------------Fin Navbar--------------- -->
+
+
+
+                    <!-- ---------------------Carte titre -------------------- -->
+<main class="flex-grow-1 pb-5">
+    <h1 class="text-center container mt-5" style="color: #87123B;"><strong> Concepts théoriques</strong> </h1>
+    <div class="container mt-5 col-sm-11">
+        <div class="card shadow-sm border-0 bg-light p-4 ">
+            <div class="card">
+                <div class="card-body">
+                    <h4 class="card-title text-center" style="color: #87123B;"><strong>Définition de la virtualisation</strong></h4>
+                    <p class="card-text text-center container mt-4">La virtualisation est une technique informatique qui permet d’<strong>exécuter plusieurs systèmes d’exploitation sur une même machine physique</strong>. Elle repose sur un <strong> hyperviseur</strong> qui partage les ressources matérielles de l’ordinateur hôte entre plusieurs machines virtuelles isolées.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+                <!-- ---------------------Fin Carte titre -------------------- -->
+
+
+    <div class="container mt-5 col-sm-11">
+
+        <!-- ----------------------Début carte sur les diff ---------------------- -->
+        <div class="card shadow-sm border-0 bg-light p-4 ">
+            <div class="card">
+                <div class="card-body">
+                    <h4 class="card-title text-center" style="color: #87123B;"><strong>Différence entre un émulateur, un simulateur et un outil de virtualisation</strong></h4>
+                    <!-- Déébut accordéon -->
+                    <div class="accordion accordion-flush container mt-5" id="accordionFlushExample">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="flush-headingOne">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne" style="color: #87123B;">
+                                    <strong>Émulateur</strong>
+                                </button>
+                            </h2>
+                            <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body text-center">
+                                    <strong>Reproduit à l’identique </strong> le comportement d’un logiciel et son architecture matérielle.
+                                    Il permet par exemple de <strong> faire fonctionner un système prévu pour une autre architecture.</strong> L'émulation est très précise mais assez lente.
+                                    <br><strong>Exemple : </strong>l'émultion d’anciennes consoles sur nos nouveaux ordinateurs !
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="flush-headingTwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo" style="color: #87123B;">
+                                    <strong>Simulateur</strong>
+                                </button>
+                            </h2>
+                            <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body text-center">
+                                    A pour but <strong> d'imiter</strong>.
+                                    Un simulateur <strong> reproduit le comportement d’un système sans exécuter réellement le système d’exploitation. </strong> Il est rapide mais peu précis.
+                                    <br><strong>Exemple : </strong>Les simultateurs de vol utilisés lors de l'apprentissage des futurs pilotes d'avions.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="flush-headingThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree" style="color: #87123B;">
+                                    <strong>Hyperviseur</strong>
+                                </button>
+                            </h2>
+                            <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body text-center">
+                                    L'hyperviseur est l'outil en charge de la virtualisation qui reprend certains principes de l'émultation mais avec des différences notables.
+                                    <strong> Il utilise l’architecture du système hôte </strong>, alors que l’émulateur la reproduisait de manière logicielle.
+                                    Il permet de <strong> faire tourner un système d’exploitation complet </strong> dans un environnement isolé appelé machine virtuelle, sur un ordinateur réel.
+                                    <br><strong>Exemple : </strong>Installation d'un environnement Linux sur Windows
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Fin accrodéon -->
+                </div>
+            </div>
+        </div>
+    </div>
+            <!-- ----------------------Fin carte sur les diff ---------------------- -->
+
+
+            <!-- ----------------------Début carte types virtualisation  ---------------------- -->
+    <div class="container mt-5 col-sm-11">
+        <div class="card shadow-sm border-0 bg-light p-4 ">
+            <div class="card">
+                <div class="card-body">
+                    <h4 class="card-title text-center" style="color: #87123B;"><strong>Les types de virtualisation</strong></h4>
+                    <p class="card-text text-center container mt-4">
+                        <strong>Il existe deux types d'hyperviseurs :</strong>
+                    <!-- Début liste à puces -->
+                    <ul>
+                        <li><strong>Hyperviseur de niveau 1 :</strong> il
+                            <strong>s'exécute directement sur le matériel</strong> et remplace le système d'exploitation de l'appareil
+                            afin de gérer plusieurs nouveaux systèmes d'exploitations.</li>
+                        <li><strong>Hyperviseur de niveau 2 :</strong> il
+                            passe par un <strong>système d'exploitation</strong> d'hébergement, qui se chargera lui-même d'éxecuter de nouveaux systèmes d'exploitations.</li>
+                        <li>
+                            Ainsi, <strong>UTM</strong>, VirtualBox et VMware Workstation sont des hyperviseurs de type 2. Stratus se sert d'hyperviseurs de type 1.
+                        </li>
+                    </ul>
+                    <!-- Fin liste à puces -->
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+            <!-- ----------------------Fin carte types virtualisation  ---------------------- -->
+
+
+
+            <!-- ----------------------Début sauvegarde vm ---------------------- -->
+    <div class="container mt-5 col-sm-11">
+        <div class="card shadow-sm border-0 bg-light p-4 ">
+            <div class="card">
+                <div class="card-body">
+                    <h4 class="card-title text-center" style="color: #87123B;"><strong>Lieu de sauvegarde de notre machine virtuelle</strong></h4>
+                    <p class="card-text text-center container mt-4">
+                        Notre machine virtuelle est sauvegardée sous forme de <strong>fichiers stockés sur
+                        le disque de la machine hôte</strong>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+            <!-- ----------------------Fin sauvegarde VM---------------- -->
+
+</main>
+
+                    <!-- --------------------------Pied de page--------------------------------------- -->
+<footer class="text-white py-3 " style="background-color: #87123B;">
+    <div class="container d-flex justify-content-between align-items-center">
+        <p class="text-center">BUT1 2025-2026</p>
+        <p class="text-center">&copy; 2025 SAES1.03. Tous droits réservés.</p>
+        <p class="text-center">SHAMSHUDINE Lina<br>MOUMENI Dounia</p>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+</body>
+</html>

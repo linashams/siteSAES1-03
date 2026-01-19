@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>SAES103</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body>
+
+                    <!--  ----------------------Navbar--------------- -->
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #87123B;">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+            <img src="assets/img/logo_universite.png" alt="logo univ" width="155" height="60">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href="presentation.html">Présentation</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link " href="questions.html">Théorie</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="machine-virtuelle.html">Machine virtuelle</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="serveur_web.html">Serveur Web</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="frise_chrono.html">Frise chronologique</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+                    <!--  ----------------------Fin Navbar--------------- -->
+
+
+
+                    <!-- ---------------------Carte titre -------------------- -->
+
+<main class="flex-grow-1 pb-5">
+    <h1 class="text-center container mt-5" style="color: #87123B;"><strong>Création et utilisation d'une machine virtuelle</strong> </h1>
+                    <!-- --------------------- FinCarte titre -------------------- -->
+
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-sm-1 text-center">
+                <div class="vr h-100" style="width: 4px; background-color: #87123B;"></div>
+            </div>
+            <div class="col-sm-10 pb-5">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5> <strong>Mise en place de l'environnement de virtualisation</strong></h5>
+                        <div class="container mt-5">
+                            <div class="row">
+                                <div class="col-md-6 d-flex mb-4">
+                                    <div class="card w-100 shadow-sm border-0">
+                                        <div style="height: 200px; overflow: hidden;">
+                                            <img src="assets/img/telechargutm.png" class="card-img-top w-100 h-100" style="object-fit: contain; padding: 20px;" alt="utm">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <h5 class="card-title text-center"><strong>L'hyperviseur :</strong> UTM</h5>
+                                            <p class="card-text text-center flex-grow-1">
+                                                Nous avons choisi UTM car cet outil de virtualisation est <strong>gratuit et adapté à notre environnement Mac</strong>. Il est facile d'utilisation et remplit ainsi pleinement
+                                                son rôle d'hyperviseur, comme VirtualBox, tout en étant adaptée à notre machine hôte, un MacBook Air 2022.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 d-flex mb-4">
+                                    <div class="card w-100 shadow-sm border-0">
+                                        <div style="height: 200px; overflow: hidden;">
+                                            <img src="assets/img/ubu.png" class="card-img-top w-100 h-100" style="object-fit: contain; padding: 20px;" alt="ubuntu">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <h5 class="card-title text-center"><strong>Le système d'exploitation :</strong> Ubuntu</h5>
+                                            <p class="card-text text-center flex-grow-1">
+                                                Nous avons choisi Ubuntu car cette <strong>distribution Linux</strong> est largement utilisée et documentée. Elle est également facile d'installation et compatible avec de nombreux services
+                                                web tels qu'Apache.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-sm-1 text-center">
+                <div class="vr h-100" style="width: 4px; background-color: #87123B;"></div>
+            </div>
+            <div class="col-sm-10 pb-5">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Création de la machine virtuelle</h5>
+                        <div class="container mt-5">
+                            <div class="row">
+                                <div class="col-md-6 d-flex mb-4">
+                                    <div class="card w-100 shadow-sm border-0">
+                                        <div style="height: 200px; overflow: hidden;">
+                                            <img src="assets/img/ram.png" class="card-img-top w-100 h-100" style="object-fit: contain; padding: 20px;" alt="installutm">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <h5 class="card-title text-center"><strong>La mémoire vive</strong> (RAM)</h5>
+                                            <p class="card-text text-center flex-grow-1">
+                                                Nous avons attribué <strong> 4 Go de mémoire vive</strong> à la machine virtuelle. Ce choix permet un fonctionnement fluide du système tout
+                                                en ne surchargeant pas la machine hôte qui contient 8Go de RAM. Le nombre de CPU a, lui été laissé par défaut.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 d-flex mb-4">
+                                    <div class="card w-100 shadow-sm border-0">
+                                        <div style="height: 200px; overflow: hidden;">
+                                            <img src="assets/img/disquedur.png" class="card-img-top w-100 h-100" style="object-fit: contain; padding: 20px;" alt="ubuntu">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <h5 class="card-title text-center"><strong>Le disque dur virtuel</strong> </h5>
+                                            <p class="card-text text-center flex-grow-1">
+                                                Nous avons configuré notre <strong>disque dur virtuel avec 64 GiB</strong>. Ce choix permet une très large
+                                                capacité de stockage tout en ne saturant pas le disque principal.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p>Les autres paramètres ont été laissés <strong>par défaut</strong> afin de garantir la stabilité et la compatibilité de la machine virtuelle.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-sm-1 text-center">
+                <div class="vr h-100" style="width: 4px; background-color: #87123B;"></div>
+            </div>
+            <div class="col-sm-10 pb-5">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Configuration de la machine virtuelle</h5>
+                        <div class="container mt-5">
+                            <div class="row">
+                                <div class="col-md-6 d-flex mb-4">
+                                    <div class="card w-100 shadow-sm border-0">
+                                        <div style="height: 200px; overflow: hidden;">
+                                            <img src="assets/img/tryorinstall.png" class="card-img-top w-100 h-100" style="object-fit: contain; padding: 20px;" alt="installationubuntu">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <p class="card-text text-center flex-grow-1">
+                                                Après le lancement de la VM, nous obtenons en premier lieu cette page qui affiche <strong> "try or install Ubuntu Server"</strong>. Elle permet ainsi de débuter l'utilisation de notre VM.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 d-flex mb-4">
+                                    <div class="card w-100 shadow-sm border-0">
+                                        <div style="height: 200px; overflow: hidden;">
+                                            <img src="assets/img/langue.png" class="card-img-top w-100 h-100" style="object-fit: contain; padding: 20px;" alt="languevm">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <p class="card-text text-center flex-grow-1">
+                                                Nous avons configuré la langue de notre VM en  <strong>français</strong>, choix essentiel pour une meilleure compréhension et adaptation.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 d-flex mb-4">
+                                    <div class="card w-100 shadow-sm border-0">
+                                        <div style="height: 200px; overflow: hidden;">
+                                            <img src="assets/img/ubuntuserver.png" class="card-img-top w-100 h-100" style="object-fit: contain; padding: 20px;" alt="ubuntuserver">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <p class="card-text text-center flex-grow-1">
+                                                Après de nombreux échecs sur notre MacBook, il était impossible d'installer une version Desktop d'Ubuntu dès le lancement. Nous avons donc décidé d'installer <strong>une version serveur</strong>.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-sm-1 text-center">
+                <div class="vr h-100" style="width: 4px; background-color: #87123B;"></div>
+            </div>
+            <div class="col-sm-10 pb-5">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5> <strong>Création du compte administrateur et installation de l'interface graphique</strong></h5>
+                        <div class="container mt-5">
+                            <div class="row">
+                                <div class="col-md-6 d-flex mb-4">
+                                    <div class="card w-100 shadow-sm border-0">
+                                        <div style="height: 200px; overflow: hidden;">
+                                            <img src="assets/img/admin.png" class="card-img-top w-100 h-100" style="object-fit: contain; padding: 20px;" alt="administrateur">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <h5 class="card-title text-center"><strong>Le compte administrateur</strong></h5>
+                                            <p class="card-text text-center flex-grow-1">
+                                                Suite à la configuration de notre VM, nous avons créé notre <strong>compte administrateur</strong> (groupe 105, binôme 02).
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 d-flex mb-4">
+                                    <div class="card w-100 shadow-sm border-0">
+                                        <div style="height: 200px; overflow: hidden;">
+                                            <img src="assets/img/installdesktop.png" class="card-img-top w-100 h-100" style="object-fit: contain; padding: 20px;" alt="desktop_ubuntu">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <h5 class="card-title text-center"><strong>L'interface graphique</strong> d'Ubuntu</h5>
+                                            <p class="card-text text-center flex-grow-1">
+                                                Le terminal nous a permis d'installer <strong>le desktop</strong> afin de rendre l'utilisation de la VM plus facile et fluide.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-sm-1 text-center">
+                <div class="vr h-100" style="width: 4px; background-color: #87123B;"></div>
+            </div>
+            <div class="col-sm-10 pb-5">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5> <strong>Création de deux utilisateurs </strong> </h5>
+                        <p class="container mt-5">Nous avons créé <strong>deux utilisateurs</strong> : <strong>Binome02_1</strong> et <strong>Binome02_2</strong>.</p>
+                        <div class="container mt-5">
+                            <div class="row">
+                                <div class="col-md-6 d-flex mb-4">
+                                    <div class="card w-100 shadow-sm border-0">
+                                        <div style="height: 200px; overflow: hidden;">
+                                            <img src="assets/img/Binom02_1.png" class="card-img-top w-100 h-100" style="object-fit: contain; padding: 20px;" alt="creation premier utilisateur">
+                                        </div>
+                                        <div class="card-body d-flex flex-column"></div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 d-flex mb-4">
+                                    <div class="card w-100 shadow-sm border-0">
+                                        <div style="height: 200px; overflow: hidden;">
+                                            <img src="assets/img/desktop_user.png" class="card-img-top w-100 h-100" style="object-fit: contain; padding: 20px;" alt="acceuil user">
+                                        </div>
+                                        <div class="card-body d-flex flex-column"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-sm-1 text-center">
+                <div class="vr h-100" style="width: 4px; background-color: #87123B;"></div>
+            </div>
+            <div class="col-sm-10 pb-5">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5> <strong>Création du groupe</strong></h5>
+                        <div class="container mt-5">
+                            <div class="row justify-content-center">
+                                <div class="col-md-6 d-flex mb-4">
+                                    <div class="card w-100 shadow-sm border-0">
+                                        <div style="height: 200px; overflow: hidden;">
+                                            <img src="assets/img/group.png" class="card-img-top w-100 h-100" style="object-fit: contain; padding: 20px;" alt="administrateur">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <h5 class="card-title text-center"><strong>Création du groupe Binome02</strong></h5>
+                                            <p class="card-text text-center flex-grow-1">
+                                                Nous utilisons la commande <em>sudo usermod -aG</em> et vérifions avec <em>groups nomuser</em>.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-sm-1 text-center">
+                <div class="vr h-100" style="width: 4px; background-color: #87123B;"></div>
+            </div>
+            <div class="col-sm-10 pb-5">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5> <strong>Personnalisation d’une invite de commande</strong></h5>
+                        <div class="container mt-5">
+                            <div class="row">
+                                <div class="col-md-6 d-flex mb-4">
+                                    <div class="card w-100 shadow-sm border-0">
+                                        <div style="height: 200px; overflow: hidden;">
+                                            <img src="assets/img/connexionbinome.png" class="card-img-top w-100 h-100" style="object-fit: contain; padding: 20px;" alt="connexion user">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <p class="card-text text-center flex-grow-1">
+                                                Édition du fichier avec <em>nano ~/.bashrc</em>.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 d-flex mb-4">
+                                    <div class="card w-100 shadow-sm border-0">
+                                        <div style="height: 200px; overflow: hidden;">
+                                            <img src="assets/img/ps1.png" class="card-img-top w-100 h-100" style="object-fit: contain; padding: 20px;" alt="variable ps1">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <p class="card-text text-center flex-grow-1">
+                                                Changement du prompt via la variable <strong>PS1</strong>.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 d-flex mb-4">
+                                    <div class="card w-100 shadow-sm border-0">
+                                        <div style="height: 200px; overflow: hidden;">
+                                            <img src="assets/img/source.png" class="card-img-top w-100 h-100" style="object-fit: contain; padding: 20px;" alt="source bash">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <p class="card-text text-center flex-grow-1">
+                                                Application avec <em>source ~/.bashrc</em>.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+
+    <!-- --------------------------Pied de page--------------------------------------- -->
+
+<footer class="text-white py-3 " style="background-color: #87123B;">
+    <div class="container d-flex justify-content-between align-items-center">
+        <p class="text-center">BUT1 2025-2026</p>
+        <p class="text-center">&copy; 2025 SAES1.03. Tous droits réservés.</p>
+        <p class="text-center">SHAMSHUDINE Lina<br>MOUMENI Dounia</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
